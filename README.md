@@ -19,3 +19,22 @@ This project predicts food delivery time using Machine Learning.
 - Scikit-learn
 - Matplotlib
 - Seaborn
+
+## Classification Models 
+
+This project also implements classification models to predict whether a delivery will be **Fast** or **Delayed**.
+
+Algorithms used:
+
+- Naive Bayes
+- K-Nearest Neighbors (KNN)
+- Decision Tree
+
+Evaluation Metrics:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+- ROC Curve
